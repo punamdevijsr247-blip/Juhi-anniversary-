@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html>
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>JUHI ❤️</title>
+
+<style>
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+font-family:Arial,sans-serif;
+}
+
+body{
+overflow:hidden;
+background:linear-gradient(-45deg,#ff4d6d,#ff758f,#ff8fab,#ff5d8f);
+background-size:400% 400%;
+animation:bg 10s ease infinite;
+color:white;
+min-height:100vh;
+}
+
+@keyframes bg{
+0%{background-position:0% 50%;}
+50%{background-position:100% 50%;}
+100%{background-position:0% 50%;}
+}
+
+.slide{
+display:none;
+height:100vh;
+padding:25px;
+justify-content:center;
+align-items:center;
+text-align:center;
+flex-direction:column;
+}
+
+.active{
+display:flex;
+animation:fade 1s;
+}
+
+@keyframes fade{
+from{opacity:0;transform:scale(.9);}
+to{opacity:1;transform:scale(1);}
+}
+
+.card{
+background:rgba(255,255,255,.15);
+padding:25px;
+border-radius:25px;
+max-width:900px;
+backdrop-filter:blur(10px);
+}
+
+h1{margin-bottom:15px;}
+p{line-height:1.8;font-size:18px;}
+
+.btns{
+position:fixed;
+bottom:20px;
+left:0;
+right:0;
+text-align:center;
+z-index:100;
+}
+
+button{
+padding:12px 18px;
+border:none;
+border-radius:25px;
+margin:5px;
+font-weight:bold;
+cursor:pointer;
+}
+
+.slide img{
+width:280px;
+border-radius:20px;
+box-shadow:0 0 20px rgba(255,255,255,0.4);
+animation:zoomPic 4s ease-in-out infinite;
+}
+
+@keyframes zoomPic{
+0%{transform:scale(1);}
+50%{transform:scale(1.08);}
+100%{transform:scale(1);}
+}
+
+.heart{
+position:fixed;
+font-size:22px;
+animation:floatHeart 8s linear infinite;
+opacity:.7;
+pointer-events:none;
+}
+
+@keyframes floatHeart{
+0%{transform:translateY(100vh) scale(0.8);opacity:0;}
+20%{opacity:1;}
+100%{transform:translateY(-120px) scale(1.3);opacity:0;}
+}
+
+@keyframes heartbeat {
+0%, 100% { transform: scale(1); }
+25% { transform: scale(1.1); }
+50% { transform: scale(1); }
+75% { transform: scale(1.15); }
+}
+
+@keyframes blink {
+0%, 100% { opacity: 1; }
+50% { opacity: 0.6; }
+}
+</style>
+</head>
+
+<body>
+
+<!-- SIRF EK AUDIO TAG -->
+<audio id="song" loop>
+  <source src="Song.mp3" type="audio/mpeg">
+</audio>
+
+<!-- TAP TO START WALA FIRST PAGE -->
+<div class="slide active">
+  <div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 80vh;">
+    <div onclick="startSong()" style="font-size: 10rem; cursor: pointer; animation: heartbeat 1.5s ease-in-out infinite; text-shadow: 0 0 40px rgba(255,77,109,0.9); margin-bottom: 20px;">
+      ❤️
+    </div>
+    <div onclick="startSong()" style="font-size: 3rem; font-weight: bold; color: white; text-shadow: 2px 2px 10px rgba(0,0,0,0.8); letter-spacing: 3px; cursor: pointer; animation: blink 2s ease-in-out infinite; border: 2px solid white; padding: 15px 40px; border-radius: 50px; background: rgba(255,255,255,0.1);">
+      TAP TO START
+    </div>
+    <p style="margin-top: 30px; font-size: 2rem; color: #ffd700;">For My Juhi ✨</p>
+  </div>
+</div>
+
+<!-- HEARTS -->
+<div class="heart" style="left:10%;animation-delay:0s;">❤️</div>
+<div class="heart" style="left:25%;animation-delay:2s;">💗</div>
+<div class="heart" style="left:40%;animation-delay:4s;">💞</div>
+<div class="heart" style="left:60%;animation-delay:1s;">🌹</div>
+<div class="heart" style="left:75%;animation-delay:3s;">❤️</div>
+<div class="heart" style="left:90%;animation-delay:5s;">💗</div>
+
+<!-- SLIDE 2 -->
+<div class="slide">
+<div class="card">
+<h1>💖 2 Beautiful Years Together 💖</h1>
+<h2>16 June 2024 ➜ 16 June 2026</h2>
+<p>Kabhi socha nahi tha ki ek chhota sa message meri zindagi ki itni khoobsurat kahani ban jayega... ❤️</p>
+</div>
+</div>
+
+<!-- SLIDE 3 -->
+<div class="slide">
+<div class="card">
+<h2>🌸 Jahan Sab Shuru Hua</h2>
+<p>
+16 June 2024 💗<br><br>
+Ek YouTube channel — Magnet Brains.<br>
+Ek anjaan ladki.<br>
+Aur ek chhota sa message...<br><br>
+"Hii Bestie, banogi? 🙈"<br><br>
+Tab kahan pata tha ki ye chhota sa message meri zindagi ki sabse khoobsurat kahani ban jayega. ❤️
+</p>
+</div>
+</div>
+
+<!-- SLIDE 4 -->
+<div class="slide">
+<div class="card">
+<h2>💗 6565 Live</h2>
+<p>
+Magnet Brains se shuru hui kahani,<br>
+ab YouTube Live tak pahunch chuki thi... 💗<br><br>
+6565 Live par ek message karne ka sangharsh...<br>
+Uff! Kitna mushkil tha woh pal.<br><br>
+Roz subah 6 baje wait karna...<br>
+Chat scroll karna...<br><br>
+Aur dopahar 2:30 baje tumhare school se lautne ka intezar karna. 🤭<br><br>
+Uff... kya pal the woh. ❤️
+</p>
+</div>
+</div>
+
+<!-- SLIDE 5 -->
+<div class="slide">
+<div class="card">
+<h2>🎵 StarMaker</h2>
+<img src="IMG_20260612_002738.jpg" width="280">
+<p>
+Aur phir shuru hua hamara StarMaker ka safar... ✨<br><br>
+Do log jo pehle sirf ek dusre ko jaante the,<br>
+dheere dheere ek dusre ke kareeb aane lage. 💗<br><br>
+Kab dosti aadat bani,<br>
+aur aadat ehsaas...<br><br>
+Shayad hume khud bhi pata nahi chala. ❤️<br><br>
+Dil ne chupke se ek naya ehsaas mehsoos karna shuru kar diya. 🌹
+</p>
+</div>
+</div>
+
+<!-- SLIDE 6 -->
+<div class="slide">
+<div class="card">
+<h2>💞 Humne Ek Dusre Ko Apnaya</h2>
+<img src="IMG_20260612_005410.jpg" width="280">
+<p>
+Aur phir woh pal aaya...<br>
+Jiska dil ko kab se intezar tha. 💞<br><br>
+Humne ek dusre ko apnaya.<br><br>
+Ek dusre ki khushiyon ko apna maana.<br><br>
+Ek dusre ke dukh ko samjha. ❤️<br><br>
+Humne sirf ek dusre ko pasand nahi kiya...<br><br>
+Humne ek dusre ko apnaya. 🌹
+</p>
+</div>
+</div>
+
+<!-- SLIDE 7 -->
+<div class="slide">
+<div class="card">
+<h2>🎂 Aapka Janamdin 🎂</h2>
+<img src="IMG_20260612_005849.jpg">
+<p>
+Aur phir aaya woh din...<br>
+Jo mere liye kisi tyohar se kam nahi tha. 💗✨<br><br>
+Aapka janamdin... 🎂<br><br>
+Sach kahun to us din aapki khushi dekhkar jo sukoon mila tha,<br>
+use shabdon me bayan kar pana mushkil hai. ❤️<br><br>
+Har chhoti si planning,<br>
+har surprise,<br>
+har wish ke piche sirf ek hi dua thi...<br><br>
+Ki aap hamesha muskuraati raho. 🌹
+</p>
+</div>
+</div>
+
+<!-- BAaki slides same pattern me... bas img src="IMG_xxx.jpg" kar dena -->
+
+<!-- LAST SLIDE -->
+<div class="slide">
+<div style="display: flex; flex-direction: column; align-items: center; justify-content: center; height: 80vh;">
+<div style="font-size: 2.2rem; font-weight: 300; color: white; text-align: center; line-height: 1.5; text-shadow: 2px 2px 15px rgba(0,0,0,0.9); padding: 30px 20px; border-top: 3px solid #ff6b6b; border-bottom: 3px solid #ff6b6b;">
+The end of 2 years<br>
+<span style="color: #ffd700; font-size: 3.5rem; font-weight: bold; text-shadow: 0 0 25px rgba(255,215,0,0.8); display: block; margin-top: 10px;">The beginning of forever</span>
+</div>
+<p style="margin-top: 40px; font-size: 1.5rem; color: #ffd700;">I Love You Juhi ❤️</p>
+</div>
+</div>
+
+<div class="btns">
+<button onclick="prev()">⬅️ Previous</button>
+<button onclick="next()">Next ❤️</button>
+</div>
+
+<script>
+let slides=document.querySelectorAll(".slide");
+let current=0;
+
+function showSlide(index){
+slides[current].classList.remove("active");
+current=index;
+slides[current].classList.add("active");
+}
+
+function next(){
+if(current<slides.length-1){
+showSlide(current+1);
+}
+}
+
+function prev(){
+if(current>0){
+showSlide(current-1);
+}
+}
+
+function startSong(){
+document.getElementById('song').play();
+next();
+}
+</script>
+
+</body>
+</html>
